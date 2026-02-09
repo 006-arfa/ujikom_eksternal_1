@@ -1,4 +1,3 @@
-// generateHash.js
 import bcrypt from 'bcrypt';
 
 const password = 'superadmin1758';
